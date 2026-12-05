@@ -354,5 +354,4 @@ Offensive report və SIEM loglarına əsasən yazılmış qaydalar:
 
 ---
 
-> ⚠️ **Qeyd:** Bu repoda parollar, API açarları (VirusTotal), Telegram bot token-ləri və Gmail App Password-ları **paylaşılmamalıdır**. Onları `.env` faylında saxlayın və `.gitignore`-a əlavə edin.
 
